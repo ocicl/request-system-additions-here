@@ -2740,6 +2740,7 @@ ufo
 ugly-tiny-infix-macro
 unboxables
 uncursed
+uneval
 unit-formulas
 unit-test
 universal-config
