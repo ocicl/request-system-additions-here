@@ -2867,6 +2867,8 @@ ziz
 zlib
 zmq
 zmq-examples
+zmtp
+zmtp/interop
 zpb-exif
 zpb-ttf
 zpng
