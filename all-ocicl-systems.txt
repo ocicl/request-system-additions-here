@@ -464,6 +464,7 @@ cl-events
 cl-ewkb
 cl-excel
 cl-fad
+cl-falsify
 cl-fast-ecs
 cl-feedparser
 cl-ffc
