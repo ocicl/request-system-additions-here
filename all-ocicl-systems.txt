@@ -2554,6 +2554,7 @@ system-locale
 tagger
 taglib
 taglib-bindings
+tagsmith
 tailrec
 tailwind-merge
 talcl
