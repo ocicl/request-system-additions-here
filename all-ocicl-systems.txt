@@ -2284,6 +2284,7 @@ random-uuid
 rate-monotonic
 ratify
 ratmath
+rcl
 re
 read-as-string
 read-csv
