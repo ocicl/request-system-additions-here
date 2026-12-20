@@ -685,6 +685,7 @@ cl-paths-ttf
 cl-pattern
 cl-patterns
 cl-paymill
+cl-paymos
 cl-paypal
 cl-pcg
 cl-pdf
