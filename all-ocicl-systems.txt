@@ -1613,6 +1613,7 @@ khazern-extrinsic
 khazern-intrinsic
 khazern-sequence-intrinsic
 kiln
+kilohinta
 kl-verify
 knx-conn
 kons-9
