@@ -428,6 +428,8 @@ cl-custom-hash-table
 cl-darksky
 cl-dasl
 cl-data-structures
+cl-datalog
+cl-datalog/lattices
 cl-date-time-parser
 cl-dbi
 cl-dbi-connection-pool
