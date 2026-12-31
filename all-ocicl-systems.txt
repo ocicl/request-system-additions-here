@@ -2785,6 +2785,7 @@ vellum-csv
 vellum-postmodern
 veq
 verbose
+verdictan
 vernacular
 verrazano
 verrazano-runtime
